@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>❤️</title>
+<style>
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg,#ffdde1,#ee9ca7);
+  overflow-x:hidden;
+}
+
+/* شاشة الدخول */
+#login{
+  position:fixed;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: url('https://i.postimg.cc/wjVTSpWn/34a1d2564af6e736970996d60261a227.jpg') no-repeat center center/cover;
+  background-size: cover;
+  z-index:999;
+}
+
+.login-box{
+  background: rgba(255,255,255,0.25);
+  backdrop-filter: blur(15px);
+  padding:30px 25px;
+  border-radius:25px;
+  text-align:center;
+  width:85%;
+  max-width:350px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+.login-box h2{
+  color:#ff4f9a;
+  margin-bottom:20px;
+  font-size:20px;
+}
+
+.login-box input{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:15px;
+  font-size:16px;
+  text-align:center;
+  margin-bottom:15px;
+}
+
+.login-box button{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:20px;
+  background:#ff4f9a;
+  color:#fff;
+  font-size:16px;
+  cursor:pointer;
+  transition: 0.3s;
+}
+
+.login-box button:hover{
+  background:#ff2d85;
+}
+
+/* محتوى الصفحة */
+#content{
+  display:none;
+  padding:20px;
+}
+
+section{
+  background:url('https://i.postimg.cc/9XnL0GsR/0b468c99e0c1e136074cc1d903e7e5b1.jpg') no-repeat center center/cover;
+  border-radius:20px;
+  padding:20px;
+  margin-bottom:20px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+h2{
+  color:#ff4f9a;
+  margin-top:0;
+}
+
+p{
+  color:#fff7fb;
+  line-height:1.8;
+  font-size:16px;
+}
+
+/* الصور */
+.img-container{
+  display:flex;
+  overflow-x:auto;
+  gap:15px;
+  width:100%;
+  max-width:800px;
+  padding:10px 0;
+}
+
+.img-container img{
+  width:200px;
+  border-radius:20px;
+  border:3px solid #ff6a95;
+  box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.scroll-hint{
+  font-size:14px;
+  color:#ffb6c1;
+  margin-top:8px;
+}
+
+/* فيديو */
+.embedded-video{
+  width:100%;
+  border-radius:15px;
+}
+
+/* آخر حاجة ليكي */
+.center-box{
+  min-height:60vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+
+/* شريط الأغنية زي القديم */
+audio{
+  width:100%;
+}
+footer{
+  text-align:center;
+  padding:20px;
+  color:#555;
+}
+</style>
+</head>
+<body>
+
+<!-- شاشة الدخول -->
+<div id="login">
+  <div class="login-box">
+    <h2> mariam ❤️ helen</h2>
+   <p>اكتبي تاريخ تعارفنا يا روحى😍</p>
+    <input type="text" id="password" placeholder="•••••">
+    <button onclick="check()">دخول</button>
+  </div>
+</div>
+
+<!-- المحتوى -->
+<div id="content">
+
+  <!-- الرسالة -->
+  <section>
+    <h2>💌 رسالة ليكي</h2>
+    <p>
+      بحبك يا احسن صاحبه عندي  
+      يا افضل ما ليا وربنا يخليكي ليا  
+      وميحرمنيش منك يا قلبي بجد  
+      ونفضل دايما نرخم على بعض كده 💕
+    </p>
+  </section>
+
+  <!-- ذكريات الصور -->
+  <section>
+    <h2>📸 ذكرياتنا ❤️</h2>
+    <div class="img-container">
+      <img src="https://i.postimg.cc/Gmq83j5L/Screenshot-20260214-203406-Tik-Tok.jpg">
+      <img src="https://i.postimg.cc/cLstNzTT/Screenshot-20260214-203348-Tik-Tok.jpg">
+      <img src="https://i.postimg.cc/MK0fNw0q/Screenshot-20260214-203414-Tik-Tok.jpg">
+      <img src="https://i.postimg.cc/VsCC9ndX/Screenshot-20260214-203419-Tik-Tok.jpg">
+      <img src="https://i.postimg.cc/Hxf7DsPT/Screenshot-20260214-203425-Tik-Tok.jpg">
+      <img src="https://i.postimg.cc/1z7qBKGL/Screenshot-20260214-203430-Tik-Tok.jpg">
+    </div>
+    <div class="scroll-hint">اسحب الصور ↔️</div>
+  </section>
+
+  <!-- فيديو -->
+  <section>
+    <video class="embedded-video" controls playsinline preload="metadata">
+      <source src="55.mp4" type="video/mp4">
+      متصفحك لا يدعم تشغيل الفيديو
+    </video>
+  </section>
+
+  <!-- الأغنية -->
+  <section>
+    <h2>🎵 أغنيتنا</h2>
+    <audio controls>
+      <source src="من اول يوم فى لقانا .mp3" type="audio/mpeg">
+      متصفحك لا يدعم تشغيل الصوت
+    </audio>
+  </section>
+
+  <!-- آخر حاجة ليكي -->
+  <section class="center-box">
+    <div>
+      <h2>آخر حاجة ليكي 💖</h2>
+      <p>
+        مهما حصل، انتي دايمًا  
+        أحلى حاجة في حياتي 🌸
+      </p>
+    </div>
+  </section>
+
+</div>
+
+<footer>معمول بحب مخصوص ❤️</footer>
+
+<script>
+const PASSWORD = "23/9";
+
+function check(){
+  const val = document.getElementById("password").value;
+  if(val === PASSWORD){
+    document.getElementById("login").style.display="none";
+    document.getElementById("content").style.display="block";
+  }else{
+    alert("غلط 😅");
+  }
+}
+</script>
+
+</body>
+</html>
